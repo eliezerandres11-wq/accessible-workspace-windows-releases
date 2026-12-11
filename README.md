@@ -15,4 +15,4 @@ This repository holds only the releases. Each release has:
 
 ## Updates
 
-The app checks for a new version a minute after it starts and once a day. It downloads the new version in the background, checks its fingerprint, and uses it the next time you start the app. Turn this off with Tools, Update Automatically; Help, Check for Updates checks at any time.
+The app checks for a new version a minute after it starts and once a day. It downloads the new version in the background and checks its fingerprint. When a new version is ready, the app asks whether to restart now. Later uses it the next time you start the app. Turn this off with Tools, Options, Update Automatically. Help, Check for Updates checks at any time, and if a version is already downloaded it asks about restarting straight away.
